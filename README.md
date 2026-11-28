@@ -2,7 +2,7 @@
 CS344 group project to create a 3 node KIND k8s cluster.
 
 ## Identification
-- Team number: ###
+- Team number: 6
 - Team name: Giff & Sons
 - Team members:
    - Connor Phelps
@@ -21,7 +21,10 @@ The benefits of this project compared to a normal web server are mostly on the b
 ## Documentation
 
 ### Summary
-This project uses KIND to run a k8s cluster on Docker. The website is bundled in an image called `c344_amd64.tar.gz`. Launching `cluster.yaml` launches the k8s cluster 
+This project uses KIND to run a k8s cluster on Docker. The website is bundled in an image called `c344_amd64.tar.gz`. Launching `cluster.yaml` launches the k8s cluster.
+
+### Diagram
+<img src="./diagram.png">
 
 ### How to run the project
 
@@ -96,7 +99,6 @@ We split the project into multiple different pieces including:
 - Writing the documentation.
 
 ### Challenges
-[Place challenges here]
  - Testing pod failure vs node failure and attempting to fit both in demo time (couldn't).
  - Figuring out compatibility for hosting the site across both ARM and AMD devices
  - Initially learning KIND documentation as well as the kubectl command library. 
@@ -115,10 +117,19 @@ We split the project into multiple different pieces including:
 - Github
 - yaml
 
+## Conclusion
+### Value
+The value of this project is that it helped us learn a somple way to set up kubernetes in Docker, and implementing useful real-world features into a web server.
 
+### Things we learned
+- Using Kubernetes
+- Using KIND
+- Creating a test to shut down a node
 
+### Things to do differently
+- Try Kubernetes without KIND for deeper learning and flexibility
 
-
+- Figure out why only the x86 version works.
 
 
 
