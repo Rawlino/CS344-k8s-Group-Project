@@ -119,7 +119,7 @@ We split the project into multiple different pieces including:
 
 ## Conclusion
 ### Value
-The value of this project is that it helped us learn a somple way to set up kubernetes in Docker, and implementing useful real-world features into a web server.
+The value of this project is that it helped us learn a simple way to set up kubernetes in Docker, and implementing useful real-world features into a web server.
 
 ### Things we learned
 - Using Kubernetes
