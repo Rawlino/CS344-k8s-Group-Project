@@ -58,8 +58,8 @@ docker run --rm -p 8080:80 c344_amd64:latest
 
 4. Apply the deployment and service:
    ```bash
-   kubectl apply -f kind/deployment.yaml
-   kubectl apply -f kind/service.yaml
+   kubectl apply -f k8s/deployment.yaml
+   kubectl apply -f k8s/service.yaml
    ```
 
 5. Confirm the nodes and pods are running:
